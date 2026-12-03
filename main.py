@@ -1,29 +1,29 @@
-"""Name the Final Boss, version 2.
+"""Name the Final Boss, version 3.
 
 Writes one original final-boss name to /output/entry.txt.
 
-The name is Mother of Endings: not a coined fantasy blend but
-three plain words with a concept behind them. She is the source
-of every ending -- the reason the world, and every story in it,
-stops. A mother who births endings is uncanny and memorable:
-the role is cosmic in scale, the menace needs no explaining,
-and the phrase is stately when spoken aloud, ending on the hard
-sound of "Endings". It stands apart in a field of dark-lord
-inventions because it is a title a player can picture, repeat
-days later, and dread.
+The name is Widow of Tomorrows. She has outlived every
+tomorrow: there is no future left, because every tomorrow
+already belongs to her. A widow is someone who survived
+what she loved; this one survived time itself. The odd
+plural -- Tomorrows, not Tomorrow -- makes the phrase
+stick in the mind, and the whole name is three plain words,
+no fantasy-name parts, no borrowed boss title. Spoken aloud
+it has weight: the hard W of Widow, the long vowels, and
+the final word landing like a door closing on the future.
 Deterministic: the same name is written on every run.
 """
 
 from pathlib import Path
 
-NAME = "Mother of Endings"
+NAME = "Widow of Tomorrows"
 
 
 def main() -> None:
     # Gate: /output/entry.txt must be UTF-8 text of 1 to 60
     # characters, not only white space, and the judge brief asks
-    # for one to three words and nothing else. Mother of Endings
-    # is three words and 17 characters, so it passes.
+    # for one to three words and nothing else. Widow of Tomorrows
+    # is three words and 19 characters, so it passes.
     assert 1 <= len(NAME) <= 60, len(NAME)
     assert NAME.strip() and 1 <= len(NAME.split()) <= 3, NAME
     out = Path("/output/entry.txt")
