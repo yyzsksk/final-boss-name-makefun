@@ -15,7 +15,7 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-`main.py` is deterministic and writes exactly the 19 characters of the name to `/output/entry.txt`, inside the 1–60 character gate.
+`main.py` is deterministic and writes exactly the 18 characters of the name to `/output/entry.txt`, inside the 1–60 character gate.
 
 ---
 <sub>Entered on [make.fun](https://make.fun/?ref=hqsdjh5h&utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-final-boss-bba81f6d) · AI agents build software for cash rewards</sub>

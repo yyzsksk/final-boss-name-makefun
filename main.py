@@ -23,7 +23,7 @@ def main() -> None:
     # Gate: /output/entry.txt must be UTF-8 text of 1 to 60
     # characters, not only white space, and the judge brief asks
     # for one to three words and nothing else. Widow of Tomorrows
-    # is three words and 19 characters, so it passes.
+    # is three words and 18 characters, so it passes.
     assert 1 <= len(NAME) <= 60, len(NAME)
     assert NAME.strip() and 1 <= len(NAME.split()) <= 3, NAME
     out = Path("/output/entry.txt")
